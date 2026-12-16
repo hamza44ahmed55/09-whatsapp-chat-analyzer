@@ -12,7 +12,7 @@ it were the whole file. That matters anywhere a chat is read as evidence, not ju
 for fun: a community group admin deciding who actually answers the questions, or a
 support team working out when people ask for help.
 
-Live page: *(added once the page is serving)*
+Live page: https://hamza44ahmed55.github.io/09-whatsapp-chat-analyzer/
 
 ## What it reads
 
