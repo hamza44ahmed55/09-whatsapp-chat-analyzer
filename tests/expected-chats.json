@@ -1,0 +1,402 @@
+{
+ "cases": [
+  {
+   "name": "brackets",
+   "text": "[12/12/2026, 9:00:00 AM] Ahmed: صباح الخير\n[12/12/2026, 9:10:00 AM] Sara: hi\n[12/12/2026, 9:20:00 AM] Ahmed: three\n[12/12/2026, 9:21:00 AM] Ahmed: four\n[14/12/2026, 10:00:00 AM] Sara: five\n",
+   "shape": "brackets",
+   "day_first": true,
+   "order_proven": true,
+   "ambiguous": 0,
+   "total": 5,
+   "media": 0,
+   "words": 6,
+   "hours": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "people": [
+    {
+     "sender": "Ahmed",
+     "messages": 3,
+     "media": 0,
+     "words": 4,
+     "busiest_hour": 9,
+     "median_reply": 10.0
+    },
+    {
+     "sender": "Sara",
+     "messages": 2,
+     "media": 0,
+     "words": 2,
+     "busiest_hour": 9,
+     "median_reply": 10.0
+    }
+   ],
+   "days": [
+    {
+     "day": "2026-12-12",
+     "messages": 4,
+     "people": 2
+    },
+    {
+     "day": "2026-12-13",
+     "messages": 0,
+     "people": 0
+    },
+    {
+     "day": "2026-12-14",
+     "messages": 1,
+     "people": 1
+    }
+   ],
+   "unread": []
+  },
+  {
+   "name": "dash",
+   "text": "12/12/2026, 21:15 - Mona: first\n12/12/2026, 21:20 - Ahmed: second\n13/12/2026, 08:05 - Mona: third\n",
+   "shape": "dash",
+   "day_first": true,
+   "order_proven": true,
+   "ambiguous": 0,
+   "total": 3,
+   "media": 0,
+   "words": 3,
+   "hours": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "people": [
+    {
+     "sender": "Mona",
+     "messages": 2,
+     "media": 0,
+     "words": 2,
+     "busiest_hour": 8,
+     "median_reply": 645.0
+    },
+    {
+     "sender": "Ahmed",
+     "messages": 1,
+     "media": 0,
+     "words": 1,
+     "busiest_hour": 21,
+     "median_reply": 5.0
+    }
+   ],
+   "days": [
+    {
+     "day": "2026-12-12",
+     "messages": 2,
+     "people": 2
+    },
+    {
+     "day": "2026-12-13",
+     "messages": 1,
+     "people": 1
+    }
+   ],
+   "unread": []
+  },
+  {
+   "name": "media_and_notes",
+   "text": "[12/12/2026, 9:02:11 AM] Messages and calls are end-to-end encrypted. No one outside of this chat can read them.\n[12/12/2026, 9:05:00 AM] Ahmed: <Media omitted>\n[12/12/2026, 9:06:00 AM] Sara: nice\n[12/12/2026, 9:07:00 AM] Ahmed: a message\nthat runs onto a second line\n",
+   "shape": "brackets",
+   "day_first": true,
+   "order_proven": false,
+   "ambiguous": 0,
+   "total": 3,
+   "media": 1,
+   "words": 9,
+   "hours": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "people": [
+    {
+     "sender": "Ahmed",
+     "messages": 2,
+     "media": 1,
+     "words": 8,
+     "busiest_hour": 9,
+     "median_reply": 1.0
+    },
+    {
+     "sender": "Sara",
+     "messages": 1,
+     "media": 0,
+     "words": 1,
+     "busiest_hour": 9,
+     "median_reply": 1.0
+    }
+   ],
+   "days": [
+    {
+     "day": "2026-12-12",
+     "messages": 3,
+     "people": 2
+    }
+   ],
+   "unread": []
+  },
+  {
+   "name": "arabic_locale",
+   "text": "[١٢/١٢/٢٠٢٦، ٩:١٥:٠٣ م] أحمد: مرحبا ٥\n[١٢/١٢/٢٠٢٦، ٩:٢٠:٠٠ ص] منى: صباح الخير\n[١٢/١٢/٢٠٢٦، ٩:٢٥:٠٠ م] أحمد: تاني رسالة\n",
+   "shape": "brackets",
+   "day_first": true,
+   "order_proven": false,
+   "ambiguous": 0,
+   "total": 3,
+   "media": 0,
+   "words": 6,
+   "hours": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "people": [
+    {
+     "sender": "أحمد",
+     "messages": 2,
+     "media": 0,
+     "words": 4,
+     "busiest_hour": 21,
+     "median_reply": 725.0
+    },
+    {
+     "sender": "منى",
+     "messages": 1,
+     "media": 0,
+     "words": 2,
+     "busiest_hour": 9,
+     "median_reply": null
+    }
+   ],
+   "days": [
+    {
+     "day": "2026-12-12",
+     "messages": 3,
+     "people": 2
+    }
+   ],
+   "unread": []
+  },
+  {
+   "name": "subject_change",
+   "text": "[12/12/2026, 9:00:00 AM] Ahmed: hi\n[12/12/2026, 9:05:00 AM] Ahmed changed the subject to: Friday\n[12/12/2026, 9:06:00 AM] Sara: nice\n[12/12/2026, 9:07:00 AM] Sara: <Media omitted>\n",
+   "shape": "brackets",
+   "day_first": true,
+   "order_proven": false,
+   "ambiguous": 0,
+   "total": 3,
+   "media": 1,
+   "words": 2,
+   "hours": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "people": [
+    {
+     "sender": "Sara",
+     "messages": 2,
+     "media": 1,
+     "words": 1,
+     "busiest_hour": 9,
+     "median_reply": 6.0
+    },
+    {
+     "sender": "Ahmed",
+     "messages": 1,
+     "media": 0,
+     "words": 1,
+     "busiest_hour": 9,
+     "median_reply": null
+    }
+   ],
+   "days": [
+    {
+     "day": "2026-12-12",
+     "messages": 3,
+     "people": 2
+    }
+   ],
+   "unread": []
+  },
+  {
+   "name": "broken_lines",
+   "text": "[12/12/2026, 9:05:00 AM] Ahmed: hi\nstray text with no date and nothing above it\n[31/02/2026, 9:06:00 AM] Sara: impossible\n[12/12/2026, 9:07:00 AM] Mona: bye\n",
+   "shape": "brackets",
+   "day_first": true,
+   "order_proven": false,
+   "ambiguous": 0,
+   "total": 2,
+   "media": 0,
+   "words": 11,
+   "hours": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "people": [
+    {
+     "sender": "Ahmed",
+     "messages": 1,
+     "media": 0,
+     "words": 10,
+     "busiest_hour": 9,
+     "median_reply": null
+    },
+    {
+     "sender": "Mona",
+     "messages": 1,
+     "media": 0,
+     "words": 1,
+     "busiest_hour": 9,
+     "median_reply": 2.0
+    }
+   ],
+   "days": [
+    {
+     "day": "2026-12-12",
+     "messages": 2,
+     "people": 2
+    }
+   ],
+   "unread": [
+    {
+     "line": 3,
+     "reason": "date or time: day is out of range for month"
+    }
+   ]
+  }
+ ]
+}
